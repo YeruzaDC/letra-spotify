@@ -1,1 +1,1 @@
-{"name":"Letra Spotify","description":"Envia la letra de una cancion de Spotify a un canal, una linea cada 2 segundos","authors":[{"name":"Yo"}],"main":"index.js","vendetta":{"icon":"ic_music"},"hash":"3685c85e4ae4a2b66c9ad7f980391dbb40e3c4044a31106eb3159e2fe34fb8b9"}
+{"name":"Letra Spotify","description":"Envia la letra de una cancion de Spotify a un canal al ritmo de la cancion","authors":[{"name":"Yo"}],"main":"index.js","vendetta":{"icon":"ic_music"},"hash":"f8d94301f6417aa3395a3ca3de5b03840f85ffa905b28dd150e8fa2ec5a6b3a0"}
